@@ -1,0 +1,34 @@
+idx,columna_original,alias,tipo
+1,Marca temporal,marca_temporal,fecha_hora
+2,¿Cuál es tu relación con PERVIL HOUSE?,relacion,categorica
+3,¿En qué franja de edad te encuentras?,edad_franja,ordinal
+4,¿En qué municipio resides actualmente?,municipio,categorica_sensible
+5,¿Qué actividad o actividades realizas (o realizaba la persona por la que respondes) en PERVIL HOUSE?,actividad,multiseleccion
+6,¿Desde cuándo participa (o participó) en PERVIL HOUSE?,antiguedad,ordinal
+7,¿Con qué frecuencia asiste (o asistía) habitualmente a las actividades?,frecuencia_asistencia,ordinal
+8,¿Cómo conociste PERVIL HOUSE por primera vez?,como_conocio,categorica
+9,"Antes de conocer o inscribirte en PERVIL HOUSE, ¿utilizabas Instagram habitualmente?",instagram_previo,categorica
+10,¿Sigues actualmente la cuenta de Instagram de PERVIL HOUSE?,sigue_ig,categorica
+11,¿Con qué frecuencia ves publicaciones o Reels de PERVIL HOUSE?,frecuencia_ig,ordinal
+12,¿Qué tipo de contenido recuerdas haber visto en el Instagram de PERVIL HOUSE?,contenido_rec,multiseleccion
+13,¿Hasta qué punto influyó Instagram en tu decisión de conocer o inscribirte en PERVIL HOUSE?,influencia_ig,ordinal
+14,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Cercanía al domicilio],fact_cercania,likert_1_5
+15,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Precio],fact_precio,likert_1_5
+16,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Horarios],fact_horarios,likert_1_5
+17,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Recomendación de conocidos],fact_recomendacion,likert_1_5
+18,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Calidad de los monitores],fact_monitores,likert_1_5
+19,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Seguridad],fact_seguridad,likert_1_5
+20,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Variedad de actividades],fact_variedad,likert_1_5
+21,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Instalaciones],fact_instalaciones,likert_1_5
+22,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Ambiente social],fact_ambiente,likert_1_5
+23,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Contenido en redes sociales],fact_redes,likert_1_5
+24,¿Cuáles fueron las principales motivaciones para elegir esta actividad?,motivos_inscripcion,multiseleccion
+25,¿En qué medida consideras que la experiencia presencial ha cumplido tus expectativas iniciales?,expectativas,ordinal
+26,¿Qué aspectos valoras más de la experiencia en PERVIL HOUSE?,aspectos_valorados,multiseleccion
+27,"En términos generales, ¿Qué valoración darías a tu experiencia en PERVIL HOUSE? (0 = Muy insatisfecho/a; 10 = Totalmente satisfecho/a)",satisfaccion_0_10,escala_0_10
+28,¿Qué probabilidad hay de que continúes participando en PERVIL HOUSE durante los próximos seis meses? (0 = Nada probable; 10 = Totalmente probable),continuidad_0_10,escala_0_10
+29,¿Qué factores podrían dificultar la continuidad de la actividad en PERVIL HOUSE?,barreras_continuidad,multiseleccion
+30,"Si has dejado de asistir (o la persona por la que respondes ya no asiste), ¿Cuál fue el principal motivo?",motivo_abandono,categorica_condicional
+31,¿Qué es lo que más valoras de PERVIL HOUSE o de la actividad deportiva que realizas?,abierta_valora,abierta
+32,¿Hay algún tipo de contenido que te gustaría encontrar en el Instagram de PERVIL HOUSE?,abierta_contenido,abierta
+33,¿Qué recomendarías mejorar para que la experiencia de los alumnos y sus familias fuera mejor?,abierta_mejoras,abierta

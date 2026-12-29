@@ -1,0 +1,11 @@
+factor_id,n_validos,mediana,iqr,media,pct_4_5,pregunta_original
+fact_05,22,4,2,3.82,59.1,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Calidad de los monitores]
+fact_03,22,3.5,1,3.5,50,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Horarios]
+fact_06,22,3.5,2,3.64,50,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Seguridad]
+fact_09,22,3.5,2,3.64,50,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Ambiente social]
+fact_08,22,3,2.75,3.45,45.5,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Instalaciones]
+fact_01,22,3,2.75,3.23,40.9,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Cercanía al domicilio]
+fact_07,22,3,2,3.05,36.4,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Variedad de actividades]
+fact_04,22,3,2,2.64,22.7,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Recomendación de conocidos]
+fact_10,22,3,1.75,2.55,22.7,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Contenido en redes sociales]
+fact_02,22,3,1,2.73,18.2,¿Qué importancia tuvieron los siguientes factores en tu decisión de participar en PERVIL HOUSE? (1 = Nada importante; 5 = Muy importante) [Precio]

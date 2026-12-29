@@ -1,0 +1,4 @@
+sigue_ig,n,n_total,n_na,denom_validos,pct,publicable_ge_5,ic95_inf,ic95_sup
+Sí,18,22,0,22,81.8,TRUE,61.5,92.7
+No,suprimido_n_menor_5,22,0,22,suprimido_n_menor_5,FALSE,suprimido_n_menor_5,suprimido_n_menor_5
+No lo sé,suprimido_n_menor_5,22,0,22,suprimido_n_menor_5,FALSE,suprimido_n_menor_5,suprimido_n_menor_5

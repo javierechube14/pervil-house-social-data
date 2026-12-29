@@ -1,0 +1,4 @@
+expectativas,n,n_total,n_na,denom_validos,pct,publicable_ge_5,ic95_inf,ic95_sup
+4 - Las ha cumplido bastante,12,22,0,22,54.5,TRUE,34.7,73.1
+5 - Las ha superado,6,22,0,22,27.3,TRUE,13.2,48.2
+3 - Las ha cumplido parcialmente,suprimido_n_menor_5,22,0,22,suprimido_n_menor_5,FALSE,suprimido_n_menor_5,suprimido_n_menor_5

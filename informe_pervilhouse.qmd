@@ -1,0 +1,357 @@
+---
+title: "Comunidad, contenidos y demanda informativa en Instagram — PervilHouse"
+subtitle: "Análisis exploratorio de publicaciones, comentarios y encuesta a familias"
+author: "Javier Echube Bestue"
+date: 2026-12-29
+date-format: "D [de] MMMM [de] YYYY"
+lang: es
+format:
+  html:
+    toc: true
+    number-sections: true
+    embed-resources: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+
+# Resumen ejecutivo
+
+Este informe presenta un diagnóstico exploratorio de **PervilHouse** a partir de **35 publicaciones** y **448 comentarios codificados** de Instagram y de una encuesta a **22 familias** (100 % padres, madres o tutores/as). Se publica con permiso de PervilHouse.
+
+Tres resultados principales:
+
+1. **Instagram genera respuestas a llamadas a la acción y, en menor medida, consultas espontáneas:** de los 448 comentarios, 100 (22,3 %) responden a la palabra clave pedida en la publicación y 38 (8,5 %) son preguntas directas con solicitud de información. Cinco reels concentran el 73,9 % de ambas señales agrupadas.
+2. **En la muestra, la calidad de los monitores presenta la mayor proporción de puntuaciones altas:** 13 de 22 familias (59,1 %) la puntúan 4–5, frente a 11 de 22 (50,0 %) en horarios, seguridad y ambiente social; una diferencia de dos respuestas que no permite hablar de una brecha consolidada.
+3. **Satisfacción y continuidad declaradas son altas entre quienes respondieron:** medianas de 8,5 y 10 sobre 10, respectivamente. Sin ex participantes en la muestra, el abandono no es estimable.
+
+El análisis busca ir más allá de las métricas habituales de plataforma para diferenciar dos formas de participación que cumplen funciones distintas:
+
+1. **Participación expresiva y comunitaria:** interacciones centradas en el humor, el reconocimiento, los elogios y la cercanía con el día a día de PervilHouse. Aunque no permite medir directamente la fidelidad o el vínculo de las familias, aporta indicios sobre cómo se manifiesta públicamente la dimensión comunitaria de la cuenta.
+2. **Participación operativa e informativa:** interacciones orientadas a resolver dudas prácticas o a responder a palabras clave solicitadas explícitamente en la publicación, que actúan como señales de interés informativo o demanda potencial.
+
+Distinguir ambas dimensiones permite evaluar cada tipo de contenido según su propósito sin confundir volumen de interacción con solicitudes de información ni con inscripciones confirmadas.
+
+---
+
+# Metodología, fuentes de datos y límites de medición
+
+* **Contexto de la cuenta:** 3.190 seguidores en el momento de referencia y ninguna publicación promocionada mediante publicidad pagada en el corpus. Las visualizaciones se usan como indicador de reproducción acumulada, no como alcance de personas únicas.
+* **Corpus de publicaciones y ventana temporal:** Se analizan **35 publicaciones** difundidas entre el **7 de julio y el 30 de noviembre de 2026**, con una antigüedad en el momento de la extracción comprendida entre **9 y 152 días** (mediana de **61 días**). La distribución por formato comprende **27 reels** (77,1 %), **6 carruseles** (17,1 %) y **2 imágenes fijas** (5,7 %).
+* **Corpus de comentarios y unidad de análisis:** Se codificaron **448 comentarios**, distribuidos en **33 de las 35 publicaciones analizadas** (2 publicaciones sin comentarios codificados). En la base de trabajo, el número de comentarios asociado a cada publicación coincide con el número de registros codificados; esta correspondencia responde al criterio de preparación y delimitación del corpus, por lo que no debe interpretarse como una validación independiente del contador original de Instagram. Cuando se emplea `comments_count` para calcular indicadores, representa los comentarios incluidos en el corpus codificado, no necesariamente el total publicado originalmente. Asimismo, la unidad de análisis es el **comentario observado** y no el usuario único.
+* **Disponibilidad de métricas entre formatos:** La variable `saves` no está disponible en la extracción (100 % ausente). Las visualizaciones (`views`) y la duración (`video_duration_seconds`) están disponibles exclusivamente para los **27 reels**. En los 6 carruseles y las 2 imágenes restantes estas métricas no están disponibles, por lo que no se imputan valores ni se interpretan como ausencia de visualizaciones.
+* **Tamaño y antigüedad de los grupos temáticos:** Los grupos temáticos presentan distinto tamaño y antigüedad (`promotional`, `n = 23`, mediana de 66 días; `community`, `n = 6`, mediana de 138 días; `entertainment`, `n = 4`, mediana de 20,5 días; `educational`, `n = 2`, mediana de 21 días). Por ello, las comparaciones entre temáticas son descriptivas y exploratorias, no causales.
+* **Sensibilidad de la codificación (`coding_confidence`):** En una escala de 1 a 3, **295 comentarios (65,8 %)** presentan confianza máxima (`3`), **58 (12,9 %)** confianza media (`2`) y **95 (21,2 %)** confianza baja (`1`). El análisis de sensibilidad muestra que la distribución temática y emocional depende parcialmente de la inclusión de comentarios de baja confianza: al restringir el corpus a los registros con confianza máxima (`n = 295`), disminuye el peso de las reacciones breves y aumenta la proporción de comentarios clasificados como `other` y `neutral`. Este resultado pone de manifiesto la ambigüedad inherente a determinados formatos de interacción en redes sociales y aconseja interpretar las distribuciones temáticas y emocionales con cautela.
+
+| Indicador | Corpus completo (`n = 448`) | Confianza máxima (`n = 295`) |
+| :--- | :---: | :---: |
+| `fun_atmosphere` | 47,1 % | 30,5 % |
+| `other` | 35,9 % | 52,5 % |
+| `neutral` | 32,8 % | 47,1 % |
+
+---
+
+# Resultados de Instagram: alcance, conversación y demanda informativa
+
+## Difusión en reels y efecto de los valores extremos
+
+En los **27 reels**, la distribución de visualizaciones es asimétrica: la **mediana es de 23.900 visualizaciones** (`IQR = 23.760`) frente a una **media de 36.061,5**. Al excluir temporalmente el reel del **12 nov** (`259.000` visualizaciones), la media desciende un **23,8 %** (hasta `27.486,2`), mientras que la mediana apenas varía (`23.900` a `23.800`). La mediana ofrece así una referencia más estable de las visualizaciones acumuladas observadas en los reels analizados, teniendo en cuenta que su antigüedad es desigual.
+
+Al observar los tres reels con mayor volumen de visualizaciones (`> 68.239,5`), conviene distinguir difusión y tasa de interacción observable (construida como la suma de *likes* y comentarios codificados dividida entre las visualizaciones disponibles):
+
+* **12 nov · Reel (`Entertainment`, 259.000 visualizaciones):** presenta una tasa de interacción observable del **3,72 %** (`(9.572 + 55) / 259.000`), por encima de la mediana de los reels (**1,13 %**, calculada sobre los 27 reels con visualizaciones, likes y comentarios válidos).
+* **28 ago · Reel (`Promotional`, 125.000 visualizaciones) y 23 ago · Reel (`Promotional`, 115.000 visualizaciones):** alcanzan cifras elevadas de visualizaciones, con tasas de interacción observable del **0,34 %** (`(396 + 28) / 125.000`) y **0,32 %** (`(327 + 37) / 115.000`), respectivamente, por debajo de la mediana de referencia.
+
+*(Nota: este indicador es una aproximación parcial a la interacción observable a partir de los datos disponibles; no incluye guardados ni otras métricas no observadas y no equivale a una tasa oficial de engagement de Instagram).*
+
+![Distribución de visualizaciones en reels y picos destacados](outputs/figures/g0_distribucion_reels.png)
+
+## Anatomía de los comentarios: participación expresiva frente a demanda operativa
+
+De los **448 comentarios codificados**, **298 (66,5 %)** no presentan señal operativa (`intent_signal == "none"`) y **150 (33,5 %)** incorporan señal de intención (`conversion_signal == 1`). Conviene separar dos conductas distintas dentro de las **138 señales de información (`info_request`, 30,8 %)**:
+
+| Indicador | Casos | Interpretación |
+|---|---:|---|
+| Respuestas a palabra clave | 100 (22,3 %) | Conducta inducida por la llamada a la acción de la publicación |
+| Preguntas directas con solicitud de información | 38 (8,5 %) | Demanda informativa formulada por iniciativa propia |
+| Intención de continuidad | 12 (2,7 %) | Disposición declarada a repetir o incorporarse |
+
+Agrupar las dos primeras como «consultas» sobrestimaría la demanda espontánea: responder a una instrucción del contenido no equivale a formular una duda propia.
+
+![Función de los comentarios según su tipo](outputs/figures/g1_funcion_comentarios.png)
+
+* **Participación expresiva:** concentrada en elogios (`praise`: 129, 28,8 %) y reacciones/emojis (`reaction`: 113, 25,2 %), especialmente en contenidos de ambiente lúdico (`fun_atmosphere`: 211, 47,1 %) y comunidad (`community`: 70, 15,6 %). Los 12 comentarios con `continuity_intent` (`praise`: 6; `other`: 5; `reaction`: 1) reflejan expresiones de afinidad y disposición declarada a repetir o incorporarse, no inscripciones confirmadas.
+* **Participación operativa/informativa:** los 138 comentarios con `info_request` aparecen asociados a respuestas a palabra clave (`keyword_cta`: 100/100) y a preguntas directas (`question`: 38/41, 92,7 %). Dentro de `theme == "other"` (161 casos, 35,9 %), 135 comentarios con confianza 3 corresponden a interacciones de tipo `keyword_cta` o `question`, lo que indica que gran parte de esa categoría responde a peticiones puntuales de información.
+* **Tono de los comentarios:** el **65,6 %** son positivos, el **32,8 %** neutrales y el **1,6 % (7 casos)** negativos. En este último grupo aparecen bromas o peticiones de mayor accesibilidad territorial o ampliación de la oferta a otras zonas; por su reducido número no se extraen conclusiones geográficas de este grupo.
+
+## Asociación de las llamadas a la acción (CTA) con las señales de intención
+
+En el conjunto de **33 publicaciones con comentarios**, conviene distinguir el agregado de comentarios de la comparación entre publicaciones individuales:
+
+* **En el agregado de comentarios:** las **25 publicaciones con CTA** reúnen **144 comentarios con señal de intención sobre 329 comentarios (43,8 %)**, frente a **6 sobre 119 (5,0 %)** en las **8 publicaciones sin CTA**. Este cálculo da mayor peso a las publicaciones con mayor volumen de comentarios.
+* **Comparación entre publicaciones:** evaluar la proporción de comentarios con señal de intención en cada publicación por separado permite observar la variación pieza a pieza sin que dominen los hilos más numerosos.
+
+En el corpus analizado, las publicaciones con CTA concentran una proporción mayor de comentarios clasificados como señales de intención. La lectura exige una cautela: 100 de las 138 solicitudes de información son respuestas a la palabra clave que la propia publicación pidió, de modo que parte de la asociación es mecánica —el CTA genera el comentario que después se cuenta como intención—. La diferencia es descriptiva, está condicionada por las características de las publicaciones y por la concentración de solicitudes en un número reducido de piezas, y no permite establecer causalidad por sí sola.
+
+![Señales de intención según presencia de CTA por publicación](outputs/figures/g2_cta_intencion_posts.png)
+
+## Concentración de consultas y diferencia entre conversación social y demanda
+
+Cinco reels promocionales con llamada a la acción e información práctica concentran **102 de las 138 señales de información (73,9 %)**, en su mayoría respuestas a la palabra clave solicitada:
+
+| Publicación (fecha y formato) | Temática | CTA | Info práctica | Comentarios codificados | Solicitudes de info (`n` y % sobre 138) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **23 ago · Reel** | Promotional | Sí | Sí | 37 | 28 (20,3 %) |
+| **2 oct · Reel** | Promotional | Sí | Sí | 25 | 21 (15,2 %) |
+| **28 ago · Reel** | Promotional | Sí | Sí | 28 | 20 (14,5 %) |
+| **19 nov · Reel** | Promotional | Sí | Sí | 26 | 17 (12,3 %) |
+| **15 oct · Reel** | Promotional | Sí | Sí | 21 | 16 (11,6 %) |
+
+![Cinco publicaciones concentran el 73,9 % de las consultas](outputs/figures/g3_top5_consultas.png)
+
+Al contrastar el volumen total de comentarios con el porcentaje de solicitudes informativas por publicación, se observa que un mayor número de comentarios no implica automáticamente un mayor volumen de consultas. Publicaciones como **23 oct (`Community`)** (41 comentarios, 0 % de solicitudes informativas) o **12 nov (`Entertainment`)** (55 comentarios, 1,8 %) concentran conversación social y afinidad, mientras que determinadas piezas promocionales con información práctica canalizan una parte importante de las consultas observadas.
+
+![Volumen de comentarios frente a solicitudes informativas](outputs/figures/g4_comentarios_vs_consultas.png)
+
+---
+# Encuesta a familias: auditoría, factores y escalas
+
+Esta sección integra el componente cuantitativo de familias (`n = 22`) con la lectura de Instagram ya desarrollada. A diferencia del bloque anterior —donde los gráficos `g0`–`g4` documentan alcance, CTA y concentración de consultas—, aquí se audita la calidad del cuestionario, se contrasta la jerarquía de factores de decisión y se documentan los límites de inferencia antes de extraer conclusiones operativas.
+
+## Diseño muestral, auditoría de calidad y privacidad
+
+* **Cobertura y unidad de análisis:** Encuesta a familias vinculadas a PervilHouse (`n = 22`, 33 columnas: marca temporal + 32 ítems, UTF-8), difundida por cuatro grupos de 130, 96, 10 y 23 personas. Como una misma persona puede estar en varios grupos y los grupos no equivalen a familias, no puede calcularse una tasa de respuesta exacta. El 100 % (22/22) corresponde a padres, madres o tutores/as de alumnos/as; no hay ex participantes (`n_ex = 0`).
+* **Completitud por bloque:** Las primeras 30 columnas (preguntas cerradas y escalas) registran 22/22 respuestas válidas. En las preguntas abiertas, la cobertura cae y varía según el esfuerzo de redacción: valoración principal (17/22, 77,3 %), mejoras sugeridas (14/22, 63,6 %) y contenido deseado en Instagram (11/22, 50,0 %).
+* **Validación de parseo y rangos:** En la matriz de 10 factores (escala 1–5) y en las escalas generales (0–10) no se detectaron valores fuera de rango ni errores de parseo (22/22 válidos por ítem).
+* **Duplicados y respuesta en línea recta:** Los posibles duplicados (por firma orientativa y por coincidencia exacta excluyendo marca temporal) se marcan para revisión manual sin borrar filas. En la matriz de factores, 2/22 registros presentan al menos 8/10 ítems válidos idénticos; se mantienen en el análisis principal y se aíslan únicamente en el análisis de sensibilidad.
+* **Cortafuegos de privacidad:** No se publican celdas con `n < 5` ni cruces finos con municipio. Las respuestas abiertas sin anonimizar, los listados de firmas coincidentes y los desgloses completos por relación permanecen en `outputs/private_review/` (excluido en `.gitignore`).
+
+## Factores de decisión (matriz 1–5) y sensibilidad
+
+La jerarquía de factores, cotejada fila a fila contra `outputs/tables/05_matriz_factores_resumen.csv` y `outputs/tables/05_matriz_factores_sensibilidad.csv`, muestra una jerarquía descriptiva dentro de la muestra, con diferencias pequeñas entre los primeros factores:
+
+| Factor | Mediana | IQR | Media | % 4–5 (`n = 22`) | Lectura analítica |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| Calidad de los monitores | 4 | 2 | 3,82 | 59,1 % (13/22) | Eje principal de valoración |
+| Horarios | 3,5 | 1 | 3,50 | 50,0 % (11/22) | Condición práctica de conciliación |
+| Seguridad | 3,5 | 2 | 3,64 | 50,0 % (11/22) | Umbral de confianza familiar |
+| Ambiente social | 3,5 | 2 | 3,64 | 50,0 % (11/22) | Dimensión comunitaria del grupo |
+| Instalaciones | 3 | 2,75 | 3,45 | 45,5 % (10/22) | Soporte físico con mayor dispersión |
+| Cercanía al domicilio | 3 | 2,75 | 3,23 | 40,9 % (9/22) | Peso intermedio, sensible al entorno |
+| Variedad de actividades | 3 | 2 | 3,05 | 36,4 % (8/22) | Complemento secundario |
+| Recomendación de conocidos | 3 | 2 | 2,64 | 22,7 % (5/22) | Canal boca-oreja minoritario en ranking |
+| Contenido en redes sociales | 3 | 1,75 | 2,55 | 22,7 % (5/22) | Peso declarado bajo en la elección |
+| Precio | 3 | 1 | 2,73 | suprimido (`n < 5`) | Menor frecuencia de puntuaciones altas |
+
+**Prueba de sensibilidad (`n = 20` sin líneas rectas):** Al excluir las 2 filas con patrón homogéneo, el orden relativo no se altera: la mediana de *calidad de los monitores* se mantiene en 4 y su porcentaje en 4–5 sube al 65,0 %. Esto sugiere que el orden descriptivo no depende de esas dos filas, sin convertir una diferencia de dos respuestas en una preferencia consolidada.
+
+```{r}
+#| label: fig-encuesta-factores
+#| fig-cap: "Jerarquía de factores de decisión en la encuesta (porcentaje en 4–5, n = 22 por factor)."
+#| out-width: "100%"
+#| echo: false
+#| warning: false
+#| message: false
+ruta_fact <- "outputs/tables/05_matriz_factores_resumen.csv"
+if (file.exists(ruta_fact)) {
+  etiquetas_factor <- c(
+    fact_01 = "Cercanía al domicilio", fact_02 = "Precio",
+    fact_03 = "Horarios", fact_04 = "Recomendación de conocidos",
+    fact_05 = "Calidad de los monitores", fact_06 = "Seguridad",
+    fact_07 = "Variedad de actividades", fact_08 = "Instalaciones",
+    fact_09 = "Ambiente social", fact_10 = "Contenido en redes sociales"
+  )
+  df_fact <- readr::read_csv(ruta_fact, show_col_types = FALSE) |>
+    dplyr::filter(pct_4_5 * n_validos / 100 >= 5) |>
+    dplyr::mutate(
+      etiqueta = stats::reorder(
+        unname(etiquetas_factor[factor_id]), pct_4_5
+      ),
+      etiqueta_pct = paste0(gsub(".", ",", pct_4_5, fixed = TRUE), " %")
+    )
+  ggplot2::ggplot(df_fact, ggplot2::aes(x = pct_4_5, y = etiqueta)) +
+    ggplot2::geom_col(width = 0.68, fill = "#2c5e7a") +
+    ggplot2::geom_text(
+      ggplot2::aes(label = etiqueta_pct),
+      hjust = -0.15,
+      size = 3.2
+    ) +
+    ggplot2::scale_x_continuous(
+      limits = c(0, max(df_fact$pct_4_5, na.rm = TRUE) + 12),
+      expand = ggplot2::expansion(mult = c(0, 0.02))
+    ) +
+    ggplot2::labs(
+      title = "Peso relativo de los factores en puntuaciones 4–5",
+      subtitle = "Encuesta a familias, n = 22 por factor",
+      x = "Porcentaje en 4–5 (%)",
+      y = NULL
+    ) +
+    ggplot2::theme_minimal(base_size = 11)
+} else {
+  plot.new()
+  text(0.5, 0.5, "Figura no disponible")
+}
+```
+
+## Escalas 0–10, seguimiento de Instagram y abandono
+
+* **Satisfacción general (`n = 22`):** Mediana de 8,5 (`IQR = 2`, rango 6–10), con 20/22 familias (90,9 %) en el tramo 8–10. La concentración en la parte alta sugiere conformidad entre quienes respondieron, pero debe leerse junto con el sesgo de autoselección.
+* **Probabilidad de continuidad a seis meses (`n = 22`):** Mediana de 10 (`IQR = 0`, rango 5–10), con 17/22 (77,3 %) en el valor máximo. La variabilidad es mínima en esta cohorte.
+* **Seguimiento de la cuenta:** El 81,8 % (18/22) declara seguir a PervilHouse en Instagram; las categorías restantes quedan suprimidas en el reporte público por tener `n < 5`.
+* **Abandono no estimable:** Con `n_ex = 0`, no procede calcular tasa ni distribución de motivos de abandono. En la pregunta condicional, 20/22 marcaron «No corresponde (sigo participando)»; las dos respuestas restantes no constituyen una muestra de ex participantes y no se interpretan como distribución de motivos de baja.
+
+```{r}
+#| label: fig-encuesta-escalas
+#| fig-cap: "Distribución observada de satisfacción y continuidad (0–10; n = 22 en cada escala)."
+#| out-width: "100%"
+#| echo: false
+#| warning: false
+#| message: false
+ruta_sat <- "outputs/tables/05_dist_satisfaccion_0_10.csv"
+ruta_cont <- "outputs/tables/05_dist_continuidad_0_10.csv"
+if (file.exists(ruta_sat) && file.exists(ruta_cont)) {
+  sat_df <- readr::read_csv(ruta_sat, show_col_types = FALSE) |>
+    dplyr::rename(puntaje = satisfaccion_0_10) |>
+    dplyr::mutate(escala = "Satisfacción (0–10)")
+  cont_df <- readr::read_csv(ruta_cont, show_col_types = FALSE) |>
+    dplyr::rename(puntaje = continuidad_0_10) |>
+    dplyr::mutate(escala = "Continuidad 6 meses (0–10)")
+  ambos <- dplyr::bind_rows(sat_df, cont_df) |>
+    dplyr::mutate(
+      puntaje = factor(puntaje, levels = 0:10),
+      etiqueta_pct = paste0(gsub(".", ",", pct, fixed = TRUE), " %")
+    ) |>
+    tidyr::complete(escala, puntaje, fill = list(n = 0, pct = 0)) |>
+    dplyr::mutate(etiqueta_pct = ifelse(pct > 0, etiqueta_pct, ""))
+  ggplot2::ggplot(ambos, ggplot2::aes(x = puntaje, y = pct)) +
+    ggplot2::geom_col(width = 0.65, fill = "#2c5e7a") +
+    ggplot2::geom_text(
+      ggplot2::aes(label = etiqueta_pct),
+      vjust = -0.4,
+      size = 3
+    ) +
+    ggplot2::facet_wrap(~ escala, ncol = 1) +
+    ggplot2::scale_y_continuous(
+      limits = c(0, max(ambos$pct, na.rm = TRUE) * 1.15),
+      expand = ggplot2::expansion(mult = c(0, 0.02))
+    ) +
+    ggplot2::labs(
+      title = "Distribución porcentual en escalas 0–10",
+      subtitle = "Encuesta a familias, n = 22 en cada escala",
+      x = "Puntuación",
+      y = "% sobre respuestas válidas"
+    ) +
+    ggplot2::theme_minimal(base_size = 11)
+} else {
+  plot.new()
+  text(0.5, 0.5, "Figura no disponible")
+}
+```
+
+## Descubrimiento, influencia declarada y expectativas
+
+* **Cómo conocieron PervilHouse (`n = 22`):** empate entre eventos, Instagram y recomendación de familiares o amigos, con 6/22 cada uno (27,3 %). El resto corresponde a búsqueda en Google o Internet, en grupo de menos de 5 y no desglosado en el reporte público. Instagram es una vía de descubrimiento tan frecuente como las presenciales y el boca-oreja, no la única.
+* **Influencia declarada de Instagram (`n = 22`):** 12/22 (54,5 %) dicen que no influyó nada; 5/22 (22,7 %), que influyó moderadamente; y 5/22 (22,7 %) se sitúan en influyó bastante o fue determinante. Nadie marcó el punto 2 de la escala. Es atribución retrospectiva, no un efecto causal.
+* **Expectativas (`n = 22`):** 18/22 (81,8 %) consideran que la experiencia ha cumplido bastante sus expectativas o las ha superado; el resto las ve cumplidas parcialmente, en grupo de menos de 5.
+
+## Respuestas abiertas: lectura cualitativa
+
+Las tres preguntas abiertas se codificaron por temas, con codificación múltiple cuando una respuesta mencionaba más de un aspecto. Son respuestas voluntarias de una parte de la muestra, así que los recuentos orientan sobre temas presentes, no sobre su peso en el conjunto de familias. No se reproducen citas literales.
+
+**Lo que más valoran (17 respuestas).** El tema dominante es el trato: monitores y personal aparecen en 7 respuestas, con referencias a paciencia, cercanía con las familias, constancia y flexibilidad para compaginar horarios. En 5 respuestas el centro es el bienestar del hijo o la hija —que va feliz, contento o gana seguridad en sí mismo—, es decir, las familias evalúan el servicio a través del estado observable del menor. Ambiente, deportividad y novedad aparecen en 3 respuestas, y la calidad o nivel de la enseñanza en 2. La lectura sociológica es clara: lo que se valora no es la instalación ni el precio, sino una relación de confianza con personas concretas y su efecto visible en el niño o la niña.
+
+**Contenido deseado en Instagram (11 respuestas).** Seis respuestas no piden nada nuevo y una valora positivamente lo que ya se publica. Las peticiones concretas son pocas y apuntan a ver la práctica: entrenamientos, saltos de los profesores y progreso del alumnado desde el primer día. Una respuesta sugiere presencia en TikTok. No aparece una demanda articulada de contenido educativo ni de información práctica; predomina la conformidad con la oferta actual entre quienes respondieron.
+
+**Mejoras sugeridas (14 respuestas).** El bloque mayor es de instalaciones y confort: climatización y temperatura en 3 respuestas, asientos para acompañantes en 2 y un baño averiado en 1. Una respuesta vincula expresamente el calor del verano con plantearse la continuidad. El segundo tema es organizativo: 2 respuestas piden mejorar las salidas y el control de recogida del alumnado, y 1 respuesta extensa critica la agrupación por niveles muy distintos, con tiempos de espera largos entre ejercicios. Aparecen también peticiones puntuales de más tiempo de clase, actividad para adultos y un día de prueba con un amigo. Dos respuestas no proponen ninguna mejora.
+
+El contraste es instructivo: la satisfacción global es alta y lo valorado es relacional, mientras que las fricciones señaladas son materiales y organizativas —temperatura, asientos, recogidas, agrupación—. Son problemas corregibles sin tocar lo que las familias consideran el núcleo del servicio.
+
+## Triangulación descriptiva (cinco ejes predefinidos)
+
+| Eje predefinido | Señal en Instagram (`35` posts, `448` comentarios) | Señal en encuesta (`n = 22`) | Lectura integrada (no causal) |
+| :--- | :--- | :--- | :--- |
+| 1. Descubrimiento e influencia | 22,3 % responde a palabra clave y 8,5 % pregunta directamente | Instagram, eventos y recomendación empatan como vía de descubrimiento (6/22 cada uno); 54,5 % dice que Instagram no influyó en su decisión y 81,8 % sigue la cuenta | Instagram descubre y resuelve consultas, pero la decisión se apoya también en eventos, recomendación y factores de sala |
+| 2. Contenido deseado vs. oferta | 65,7 % de publicaciones son promocionales | De 11 respuestas abiertas, 6 no piden contenido nuevo; las peticiones concretas son ver entrenamientos, saltos de profesores y progreso del alumnado | No se observa demanda insatisfecha articulada; lo pedido refuerza mostrar la práctica y a los monitores |
+| 3. Satisfacción vs. tono | 65,6 % positivos, 32,8 % neutrales, 1,6 % negativos | Mediana de satisfacción 8,5 (90,9 % en 8–10) | Resultados compatibles en dos fuentes independientes, con poblaciones y unidades distintas; no se validan mutuamente |
+| 4. Continuidad vs. señales | 2,7 % de comentarios con señal de continuidad | Mediana de continuidad 10 (77,3 % en 10) | Públicos y momentos distintos; no es contradicción |
+| 5. Factores vs. consultas | Consultas concentradas en 5 reels con CTA/info | Monitores (59,1 %), horarios, seguridad y ambiente (50,0 %) | La pieza informativa canaliza consultas; la encuesta sitúa el peso de la decisión en factores de la experiencia presencial |
+
+## Interpretación sociológica: qué significan estos patrones
+
+El valor del diseño mixto no está en sumar dos descriptivos, sino en que cada fuente corrige la lectura de la otra. Instagram muestra conducta observable en público; la encuesta recoge atribuciones y valoraciones declaradas por familias ya vinculadas. Entre ambas aparece una secuencia plausible —descubrimiento, consulta, decisión, permanencia— en la que cada fase responde a una lógica distinta.
+
+**Descubrir no es decidir.** Instagram empata con eventos y recomendación como vía de descubrimiento (6/22 cada uno), pero más de la mitad de las familias dice que no influyó en su decisión y el contenido en redes pesa poco entre los factores de elección. La plataforma funciona como escaparate y canal de consulta; la decisión se apoya en confianza relacional y condiciones prácticas: monitores, horarios, seguridad y ambiente. Es coherente con una actividad infantil o familiar, donde quien decide delega el cuidado de otra persona y la confianza en quien la atiende pesa más que la comunicación de marca.
+
+**La participación tiene dos gramáticas.** La expresiva —elogios, reacciones, ambiente lúdico— sostiene públicamente la comunidad y hace visible que hay un grupo al que pertenecer. La operativa —palabra clave y preguntas— convierte esa visibilidad en contactos potenciales. Confundirlas lleva a evaluar un reel de comunidad por consultas o uno promocional por elogios. Además, la respuesta a palabra clave es una conducta diseñada por la propia publicación: mide capacidad de activar, no demanda espontánea.
+
+**Satisfacción alta entre quienes se quedan.** Las medianas de satisfacción y continuidad describen a familias actuales que decidieron responder; es el sesgo del superviviente. Sin ex participantes ni alumnado, el informe explica la permanencia declarada de los convencidos, no las razones de abandono ni la experiencia de quienes no respondieron.
+
+**El precio apenas aparece como factor alto** en esta muestra, lo que puede leerse de dos maneras no excluyentes: la propuesta se percibe ajustada a su coste, o quienes responden ya asumieron ese coste al inscribirse y lo descuentan al valorar. Distinguirlo exigiría preguntar también a quienes no se inscribieron.
+
+# Conclusiones, recomendaciones prácticas y cierre metodológico
+
+Tres respuestas cierran el diagnóstico. Primera: Instagram desempeña en PervilHouse un papel de descubrimiento, escaparate comunitario y canal de consulta, no de palanca única de inscripción. Segunda: las familias que respondieron valoran sobre todo la calidad de los monitores, seguida de horarios, seguridad y ambiente social, con diferencias pequeñas entre factores. Tercera: todavía no puede saberse cuántas consultas se convierten en contactos, clases de prueba o inscripciones, ni por qué abandona quien se va.
+
+| Área | Acción propuesta | Indicador de seguimiento |
+|---|---|---|
+| Información práctica | Destacados y publicación fijada con horarios, edades, precios, ubicación e inscripción | Preguntas directas repetidas sobre información básica |
+| Monitores | Vídeos que muestren metodología, acompañamiento y dinámicas reales | Consultas y respuestas asociadas a esas publicaciones |
+| Comunidad | Mantener contenidos de actividades, eventos y experiencias | Comentarios expresivos y compartidos |
+| Captación | Diferenciar publicaciones con CTA informativo de las de entretenimiento | Preguntas directas y contactos recibidos, separados de respuestas a palabra clave |
+| Recorrido completo | Registrar contactos por Instagram, clases de prueba e inscripciones | Conversión observada entre fases, no solo señales |
+| Evaluación | Repetir encuesta y codificación tras los cambios | Comparación de indicadores antes y después |
+| Instalaciones y organización | Atender climatización, asientos para acompañantes y control de recogidas; revisar agrupación por niveles y tiempos de espera | Quejas y menciones en la siguiente oleada de encuesta |
+
+## Limitaciones y amenazas a la validez
+
+* **Muestra no probabilística:** La encuesta es voluntaria y de conveniencia; sus porcentajes describen a quienes respondieron y no se presentan intervalos como estimación poblacional.
+* **Autoselección y denominador inexacto:** Con `n = 22`, cada respuesta desplaza porcentajes ≈ 4,5 puntos. La difusión por cuatro grupos (130, 96, 10 y 23 personas, con posibles solapamientos) impide calcular una tasa de respuesta exacta por familia.
+* **Cobertura incompleta de trayectorias:** Sin ex participantes ni respuesta directa del alumnado, el informe no explica bajas ni conversión real.
+* **Atribución retrospectiva y no independencia:** La influencia declarada de Instagram es retrospectiva, y los comentarios están agrupados por publicación (codificación realizada por una sola persona, sin doble codificación independiente).
+
+## Reproducibilidad y control de publicación
+
+* **Scripts y artefactos:** Pipeline en R (`01`–`05`, `tidyverse`), diccionario en `outputs/tables/05_codebook_columnas.csv` y tablas agregadas en `outputs/tables/`.
+* **Exclusiones activas:** `data/raw/` y `outputs/private_review/` fuera del repositorio mediante `.gitignore`.
+* **Permiso:** El informe se publica con permiso de PervilHouse. Las preguntas de multiselección se auditaron por valores literales y no forman parte de los resultados publicados; ninguna celda con `n < 5` se desglosa.
+
+## Apéndice: codificación de comentarios
+
+El diccionario completo está en `codebook_comentarios.md`. En síntesis:
+`comment_type` clasifica la función del comentario (elogio, reacción,
+respuesta a palabra clave, pregunta, etiqueta u otro), `intent_signal`
+recoge la señal operativa (sin señal, solicitud de información o intención
+de continuidad), `sentiment` el tono, `theme` el tema y
+`coding_confidence` la confianza autoevaluada de la codificación (1–3).
+`conversion_signal` vale 1 cuando hay señal de intención y no equivale a
+inscripciones confirmadas. La respuesta a palabra clave se codifica siempre
+como solicitud de información, porque en los vídeos se pedía comentar esa
+palabra a cambio de recibir más información; si un comentario encajaba en
+dos tipos, se asignó el que mejor encajaba.
+
+## Apéndice: diccionario de la encuesta
+
+```{r}
+#| label: tbl-codebook-encuesta
+#| echo: false
+ruta_codebook <- "outputs/tables/05_codebook_columnas.csv"
+if (file.exists(ruta_codebook)) {
+  codebook <- readr::read_csv(ruta_codebook, show_col_types = FALSE)
+  knitr::kable(
+    codebook,
+    col.names = c("N.º", "Pregunta original", "Alias", "Tipo")
+  )
+} else {
+  cat("Diccionario no disponible.")
+}
+```
+
+## Apéndice: entorno de cálculo
+
+```{r}
+#| label: session-info
+#| echo: false
+sessionInfo()
+```

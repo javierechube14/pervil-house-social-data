@@ -1,0 +1,10 @@
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/README.md
+outputs/private_review/
+.Rhistory
+.RData
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
