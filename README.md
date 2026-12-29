@@ -18,7 +18,8 @@ Instagram metrics show what happened on the platform. They do not show why a fam
 
 ## Contents
 
-- `informe_pervilhouse.qmd` — full technical report (Spanish, Quarto).
+- [`informe_pervilhouse.html`](https://javierechube14.github.io/pervil-house-social-data/informe_pervilhouse.html) — full technical report, rendered (Spanish).
+- `informe_pervilhouse.qmd` — report source (Quarto).
 - `codebook_comentarios.md` — comment coding definitions.
 - `scripts/` — numbered R pipeline (01 cleaning and audit → 05 survey analysis).
 - `outputs/tables/` — aggregated public tables, small cells suppressed.
